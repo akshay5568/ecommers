@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Banner from "../../public/Banner.jpg";
 const HomeBanner = () => {
-  const banner = [{ img: {} }];
   return (
     <div className="p-3 max-sm:hidden">
       <div className="w-full h-87">
